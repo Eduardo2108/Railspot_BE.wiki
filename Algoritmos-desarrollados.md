@@ -1,1 +1,2 @@
-Dijkstra y toda esa picha
+# Dijkstra o algoritmo de caminos múltiples:
+El algoritmo de Dijkstra es utilizado para calcular la ruta más corta entre un nodo del grafo y todos los demás, este algoritmo tiene una eficiencia de O(n^2), además que este algoritmo se caracteriza por elegir el mejor camino posible en cada iteración y de esta manera encontrar la ruta “más barata”, la implementación del algoritmo fue creada sobre listas enlazadas, y se implementó un objeto el cual alberga los elementos requeridos internamente por el algoritmo (un nodo, su predecesor y el peso).
