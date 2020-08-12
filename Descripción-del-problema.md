@@ -1,1 +1,3 @@
-descripción de la progra
+Este proyecto representa una solución a las necesidades de empresas especializadas en el ofrecimiento de medios de transporte (en este caso trenes), a traves de internet, ya que se debe desarrollar una página web que permita y facilite la compra de tiquetes en linea, de modo que se puedan hacer reservaciones de tiquetes mediante un medio no físico y que posteriormente se puedan utilizar estos tiquetes para la utilización de los trenes ofrecidos por la empresa.
+
+Este repositorio enfatiza en el diseño y codificación del backend (funciones internas de la página web), por lo que, mas específicamete, el problema a resolver corresponderá al desarrollo de las funciones o metodos necesarios para que la página web pueda ser utilizada correctamente.
